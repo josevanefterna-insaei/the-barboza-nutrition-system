@@ -1,6 +1,6 @@
 (() => {
   const checkouts = {
-  "nutrition": ""
+  "nutrition": "https://pay.hotmart.com/W107707314T?off=3uizghcv"
 };
   if (!Object.values(checkouts).every(Boolean)) return;
 
