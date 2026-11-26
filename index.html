@@ -8,12 +8,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="black-friday.css">
+  <script defer src="black-friday.js"></script>
 </head>
 <body>
 <header><a href="#top" class="brand"><i></i> BARBOZA <small>NUTRITION SYSTEM</small></a><a href="#oferta" class="topcta">QUERO ACESSAR</a></header>
 <main id="top">
 <section class="hero wrap">
 <div>
+    <aside class="bf-hero-bar" data-bf-only hidden aria-label="Black Friday"><div class="bf-hero-copy"><strong>BLACK FRIDAY · 50% DE DESCONTO</strong><span>26/11 às 12h a 28/11 às 12h · Horário de Brasília</span></div><a class="bf-hero-cta" href="#oferta">Ver oferta →</a></aside>
 <p class="eyebrow">THE BARBOZA METHOD • NUTRIÇÃO</p>
 <h1>THE BARBOZA<br><b>NUTRITION SYSTEM</b></h1>
 <p class="kicker">CARNÍVORA + ANIMAL-BASED</p>
@@ -84,7 +87,8 @@
 
 <section class="wrap" id="oferta"><div class="offer">
 <div><p class="eyebrow">THE BARBOZA NUTRITION SYSTEM</p><h2>Tudo em um único sistema.</h2><ul><li>Guia Nutricional Carnívoro</li><li>Planejamento Nutricional Carnívoro</li><li>Guia Nutricional Animal-Based</li><li>Planejamento Nutricional Animal-Based</li><li>Coleções de receitas</li><li>Guia de segurança e conservação de carnes</li></ul></div>
-<div class="price"><small>PREÇO NORMAL</small><del>R$47</del><small>PREÇO DE LANÇAMENTO</small><strong>R$37</strong><span>Pagamento único</span><a class="btn checkout" href="#">QUERO ACESSAR AGORA →</a><em>Acesso digital após confirmação do pagamento.</em></div>
+<div class="price"><small data-bf-normal>PREÇO NORMAL</small><del data-bf-normal>R$47</del><small data-bf-normal>PREÇO DE LANÇAMENTO</small><strong data-bf-normal>R$37</strong>
+      <div class="bf-price" data-bf-only hidden><span class="bf-previous">Preço de lançamento atual <del>R$ 37,00</del></span><div class="bf-price-label"><span>PREÇO BLACK FRIDAY</span><span class="bf-percent">50% DE DESCONTO</span></div><strong class="bf-amount">R$ 18,50</strong></div><span>Pagamento único</span><a class="btn checkout" data-bf-checkout="nutrition" href="https://pay.hotmart.com/W107707314T?off=l4fqztts">QUERO ACESSAR AGORA →</a><em>Acesso digital após confirmação do pagamento.</em></div>
 </div></section>
 
 <section class="narrow faq">
@@ -142,7 +146,7 @@
 
   </div>
 </footer>
-<div class="sticky"><div><small>LANÇAMENTO</small><b>R$37</b></div><a class="checkout" href="#">QUERO ACESSAR</a></div>
+<div class="sticky"><div><small data-bf-normal>LANÇAMENTO</small><b data-bf-normal>R$37</b><small data-bf-only hidden>BLACK FRIDAY · 50% DE DESCONTO</small><b data-bf-only hidden>R$ 18,50</b></div><a class="checkout" data-bf-checkout="nutrition" href="https://pay.hotmart.com/W107707314T?off=l4fqztts">QUERO ACESSAR</a></div>
   
 <style>
   .nutrition-legal-links {
@@ -318,5 +322,4 @@
 })();
 </script>
 
-<script src="script.js"></script>
 </body></html>
